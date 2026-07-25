@@ -1,35 +1,37 @@
 {
-  "name": "meta-tag-preview",
-  "displayName": "Meta Tag Preview",
-  "description": "Hover over HTML meta tags and title tags to see instant previews — SEO descriptions, Open Graph tags, and more.",
-  "version": "1.0.1",
-  "publisher": "idealmediapro",
-  "homepage": "https://idealmediapro.com",
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/idealmediapro/meta-tag-preview"
-  },
-  "bugs": {
-    "url": "https://github.com/idealmediapro/meta-tag-preview/issues"
-  },
-  "license": "MIT",
-  "engines": {
-    "vscode": "^1.60.0"
-  },
-  "categories": [
-    "Other"
-  ],
-  "keywords": [
-    "meta tags",
-    "SEO",
-    "preview",
-    "open graph",
-    "HTML"
-  ],
-  "icon": "icon.png",
-  "activationEvents": [
-    "onLanguage:html"
-  ],
-  "main": "./extension.js",
-  "contributes": {}
+    "name":  "meta-tag-preview",
+    "displayName":  "Meta Tag Preview",
+    "description":  "Hover over HTML meta tags and title tags to see instant previews — SEO descriptions, Open Graph tags, and more.",
+    "version":  "1.0.2",
+    "publisher":  "idealmediapro",
+    "homepage":  "https://idealmediapro.com",
+    "repository":  {
+                       "type":  "git",
+                       "url":  "https://github.com/idealmediapro/meta-tag-preview"
+                   },
+    "bugs":  {
+                 "url":  "https://github.com/idealmediapro/meta-tag-preview/issues"
+             },
+    "license":  "MIT",
+    "engines":  {
+                    "vscode":  "^1.60.0"
+                },
+    "categories":  [
+                       "Other"
+                   ],
+    "keywords":  [
+                     "meta tags",
+                     "SEO",
+                     "preview",
+                     "open graph",
+                     "HTML"
+                 ],
+    "icon":  "icon.png",
+    "activationEvents":  [
+                             "onLanguage:html"
+                         ],
+    "main":  "./extension.js",
+    "contributes":  {
+
+                    }
 }
