@@ -26,4 +26,4 @@ MIT
 
 ---
 
-Built by [Ideal Media Pro](https://idealmediapro.com) — websites, local SEO, and Google Ads that get local businesses found.
+Built by [Ideal Media Pro](https://idealmediapro.com/web-design-for-home-services) — websites, local SEO, and Google Ads that get local businesses found.
