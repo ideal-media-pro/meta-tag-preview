@@ -2,7 +2,7 @@
   "name": "meta-tag-preview",
   "displayName": "Meta Tag Preview",
   "description": "Hover over HTML meta tags and title tags to see instant previews — SEO descriptions, Open Graph tags, and more.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "publisher": "idealmediapro",
   "homepage": "https://idealmediapro.com",
   "repository": {
@@ -26,7 +26,7 @@
     "open graph",
     "HTML"
   ],
-  "icon": "icon.svg",
+  "icon": "icon.png",
   "activationEvents": [
     "onLanguage:html"
   ],
