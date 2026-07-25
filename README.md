@@ -14,7 +14,7 @@ Hover over HTML `<meta>` tags and `<title>` tags to see instant previews directl
 
 Open any HTML file, place your cursor over a meta or title tag, and a hover tooltip shows a formatted preview.
 
-![screenshot](screenshot.png)
+![screenshot](https://raw.githubusercontent.com/ideal-media-pro/meta-tag-preview/master/screenshot.png)
 
 ## Requirements
 
